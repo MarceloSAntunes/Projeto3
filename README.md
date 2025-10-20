@@ -1,1 +1,1 @@
-Este projeto é um exercício de github do curso <a href= "https://rodolfomori.com.br/devclub">DevClub</a>.
+Este projeto é um exercício de github do curso <a href= "https://devclub.com.br">DevClub</a>.
